@@ -1,5 +1,5 @@
 # Adaptive Scraping Router
-[![CI](https://github.com/GuralSyncalypse/adaptive-scraping-router/actions/workflows/ci.yml/badge.svg)](https://github.com/<owner>/<repo>/actions/workflows/ci.yml)
+[![CI](https://github.com/GuralSyncalypse/adaptive-scraping-router/actions/workflows/ci.yml/badge.svg)](https://github.com/GuralSyncalypse/adaptive-scraping-router/actions/workflows/ci.yml)
 
 Input a URL, auto-probe rendering and anti-bot signals, then escalate between
 **BeautifulSoup (httpx)** and **Crawl4AI** only when needed. Output is normalized
