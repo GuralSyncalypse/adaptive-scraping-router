@@ -1,0 +1,10 @@
+{
+  "name": "products",
+  "container_selector": ".product-card",
+  "fields": {
+    "title": { "selector": ".title", "required": true },
+    "price": { "selector": ".price" },
+    "url": { "selector": ".link", "attr": "href" }
+  },
+  "dedup_keys": ["title", "price"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "fallback_check",
+  "container_selector": ".js-injected-card",
+  "fields": {
+    "title": { "selector": ".title", "required": true }
+  },
+  "dedup_keys": ["title"]
+}

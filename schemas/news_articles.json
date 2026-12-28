@@ -1,0 +1,10 @@
+{
+  "name": "articles",
+  "container_selector": "article.item-news",
+  "fields": {
+    "title": { "selector": "h3.title-news a, h2.title-news a", "required": true },
+    "summary": { "selector": "p.description a" },
+    "url": { "selector": "h3.title-news a, h2.title-news a", "attr": "href" }
+  },
+  "dedup_keys": ["url"]
+}
